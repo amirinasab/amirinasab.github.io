@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohamadreza Amirinasab</title>
+<meta name="claude:search" content="Personal academic homepage of an economics PhD candidate in macroeconomics and monetary economics. Shows a photo, a short bio, contact links, a CV download and a research section with a work-in-progress paper and its abstract. Clean two-column academic website in the style of a Jekyll minimal theme.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE  formal and quiet: an academic homepage, like a working-paper title page
+   IDEA   the cover of a central-bank working paper: one heavy rule, serif title, calm text
+   PICTURE his own photo, large in a left column that stays in view
+   COLOUR white ground, near-black ink, Virginia Tech maroon for links and the CV button
+   TYPE   Libre Caslon Text for name and headings + Inter for body
+   LAYOUT laptop: photo/contact column left, bio and research right; phone: photo, name, bio, research */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141113);--ink:light-dark(#16141a,#ece7ea);--muted:light-dark(#5d5a62,#aaa3a8);--rule:light-dark(#dcd8dc,#3a3337);--accent:light-dark(#861f41,#e58aa7);--accent-ink:light-dark(#ffffff,#1a0d12);--soft:light-dark(#f7f2f4,#1f191c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+h1,h2,h3{font-family:"Libre Caslon Text",Georgia,serif;font-weight:700;line-height:1.1;letter-spacing:-.01em;margin:0}
+.wrap{max-width:1100px;margin:0 auto;padding-inline:max(5vw,16px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{border-top:6px solid var(--accent);border-bottom:1px solid var(--rule);background:var(--bg);position:sticky;top:0;z-index:5}
+.top .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 24px;min-height:60px}
+.brand{font-family:"Libre Caslon Text",Georgia,serif;font-size:18px;color:var(--ink);text-decoration:none}
+.nav{display:flex;gap:6px}
+.nav a{color:var(--ink);text-decoration:none;font-weight:500;font-size:16px;padding:10px 12px;border-radius:6px}
+.nav a:hover{background:var(--soft);color:var(--accent)}
+@media (max-width:460px){.brand{font-size:16px}.nav a{padding:10px 8px;font-size:15px}.top .wrap{gap:4px 12px}}
+</style>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#about">Mohamadreza Amirinasab</a>
+    <nav class="nav" aria-label="Main">
+      <a href="#research">Research</a>
+      <a href="Amirinasab_CV.pdf" target="_blank" rel="noopener">CV</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+.page{display:grid;grid-template-columns:290px minmax(0,1fr);gap:clamp(32px,5vw,72px);padding-block:clamp(32px,5vw,64px)}
+.side{position:sticky;top:96px;align-self:start}
+.photo{display:block;width:100%;height:auto;max-width:290px;aspect-ratio:1;object-fit:cover;border-radius:10px}
+.side h1{font-size:clamp(30px,3vw,36px);margin-top:22px;text-wrap:balance}
+.aff{color:var(--muted);margin:8px 0 0;line-height:1.45}
+.cv{display:inline-flex;align-items:center;gap:10px;margin-top:20px;min-height:44px;padding:0 20px;background:var(--accent);color:var(--accent-ink);border-radius:8px;font-weight:600;text-decoration:none}
+.cv:hover{filter:brightness(1.08)}
+.cv svg{width:18px;height:18px}
+.contact{list-style:none;margin:24px 0 0;padding:20px 0 0;border-top:1px solid var(--rule);display:grid;gap:12px;font-size:16px}
+.contact li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:10px;align-items:start}
+.contact svg{width:18px;height:18px;margin-top:4px;color:var(--muted)}
+.contact span{color:var(--muted)}
+.contact a{overflow-wrap:anywhere}
+@media (max-width:820px){
+  .page{grid-template-columns:minmax(0,1fr)}
+  .side{position:static;display:grid;grid-template-columns:150px minmax(0,1fr);gap:0 22px;align-items:start}
+  .photo{grid-row:span 3;max-width:150px;align-self:start}
+  .side h1{margin-top:4px}
+  .contact{grid-column:1/-1}
+}
+@media (max-width:460px){
+  .side{grid-template-columns:110px minmax(0,1fr);gap:0 16px}
+  .photo{max-width:110px}
+  .side h1{font-size:26px}
+}
+</style>
+<main class="wrap page" id="about">
+  <aside class="side">
+    <img class="photo" src="photo.jpg" alt="Photo of Mohamadreza Amirinasab" width="400" height="400">
+    <h1>Mohamadreza Amirinasab</h1>
+    <p class="aff">PhD Candidate in Economics<br>Virginia Tech</p>
+    <a class="cv" href="Amirinasab_CV.pdf" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg>
+      Curriculum Vitae
+    </a>
+    <ul class="contact">
+      <li>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+        <a href="mailto:amirinasab@vt.edu">amirinasab@vt.edu</a>
+      </li>
+      <li>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2.5 2.5 0 0 1 5 0v4M12 10v7"/></svg>
+        <a href="https://www.linkedin.com/in/mohamadreza-amirinasab-5a4174196/" target="_blank" rel="noopener">LinkedIn</a>
+      </li>
+      <li>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+        <span>3053 Pamplin Hall<br>880 West Campus Drive<br>Blacksburg, VA 24061</span>
+      </li>
+    </ul>
+  </aside>
+
+  <style>
+  .bio p{margin:0 0 18px;max-width:66ch}
+  .bio .lead{font-family:"Libre Caslon Text",Georgia,serif;font-size:clamp(21px,2.1vw,25px);line-height:1.45;color:var(--ink)}
+  .bio .now{color:var(--muted)}
+  .sec{margin-top:clamp(40px,5vw,60px)}
+  .sec h2{font-size:clamp(30px,3vw,38px);padding-bottom:14px;border-bottom:3px solid var(--ink)}
+  .sec h3{font-size:21px;margin:28px 0 0;color:var(--muted);font-weight:400;font-style:italic}
+  .paper{padding:22px 0 26px;border-bottom:1px solid var(--rule)}
+  .paper h4{font-family:"Libre Caslon Text",Georgia,serif;font-size:22px;line-height:1.3;margin:0}
+  .paper .abs{margin:14px 0 0;font-size:16px;line-height:1.65;color:var(--muted);max-width:72ch}
+  .paper .abs b{color:var(--ink);font-weight:600}
+  .foot{border-top:1px solid var(--rule);color:var(--muted);font-size:14px}
+  .foot .wrap{padding-block:24px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px}
+  </style>
+  <div>
+    <section class="bio" aria-label="About">
+      <p class="lead">I am an Economics PhD candidate at Virginia Tech with interests in macroeconomics and monetary economics.</p>
+      <p class="now">My current work asks how much of a monetary policy surprise is really news about risk, and how central bank announcements in the United States and the euro area move risk compensation in financial markets.</p>
+    </section>
+
+    <section class="sec" id="research">
+      <h2>Research</h2>
+      <h3>Work in progress</h3>
+      <article class="paper">
+        <h4>The Risk Dimension of Monetary Policy Announcements</h4>
+        <p class="abs"><b>Abstract:</b> High-frequency studies typically extract risk shifts orthogonally to interest-rate surprises, even though rate surprises are read off prices that embed risk compensation. Using a market volatility index and an asset-bundle index, I instead allow a risk-related shock to load directly on monetary policy surprises. Risk accounts on average for 46 percent of asset-bundle variance and 35 percent of rate-surprise variance in the United States, and for 36 and 22 percent in the euro area, although the estimated posterior intervals are wide. Dynamically, Risk is followed by higher Treasury implied volatility over the first month in the United States, higher euro swaption implied volatility at days 20 and 60, and a short-run rise in the U.S. ten-year term premium. In the United States, monetary policy and information shocks also raise Treasury implied volatility and the term premium in the following weeks. A New Keynesian model with Bayesian learning then shows how both independent volatility news and the endogenous effects of monetary and information shocks can change risk compensation.</p>
+      </article>
+    </section>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>Department of Economics, Virginia Tech</span>
+    <span>Last updated December 2026</span>
+  </div>
+</footer>
+
+</body>
+</html>
