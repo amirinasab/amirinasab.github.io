@@ -53,7 +53,8 @@ h1,h2,h3{font-family:"Libre Caslon Text",Georgia,serif;font-weight:700;line-heig
 .page{display:grid;grid-template-columns:290px minmax(0,1fr);gap:clamp(32px,5vw,72px);padding-block:clamp(32px,5vw,64px)}
 .side{position:sticky;top:96px;align-self:start}
 .photo{display:block;width:100%;height:auto;max-width:290px;aspect-ratio:1;object-fit:cover;border-radius:10px}
-.aff{color:var(--ink);font-family:"Libre Caslon Text",Georgia,serif;font-size:21px;margin:18px 0 0;line-height:1.3}
+.aff{display:flex;align-items:center;gap:10px;color:var(--ink);font-family:"Libre Caslon Text",Georgia,serif;font-size:21px;margin:18px 0 0;line-height:1.3}
+.vt{width:auto;height:26px;flex:none}
 .cv{display:inline-flex;align-items:center;gap:10px;margin-top:20px;min-height:44px;padding:0 20px;background:var(--accent);color:var(--accent-ink);border-radius:8px;font-weight:600;text-decoration:none}
 .cv:hover{filter:brightness(1.08)}
 .cv svg{width:18px;height:18px}
@@ -77,7 +78,7 @@ h1,h2,h3{font-family:"Libre Caslon Text",Georgia,serif;font-weight:700;line-heig
 <main class="wrap page" id="about">
   <aside class="side">
     <img class="photo" src="photo.jpg" alt="Photo of Mohamadreza Amirinasab" width="400" height="400">
-    <p class="aff">Virginia Tech</p>
+    <p class="aff"><img class="vt" src="vt-logo.png" alt="" width="55" height="26">Virginia Tech</p>
     <a class="cv" href="Amirinasab_CV.pdf" target="_blank" rel="noopener">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg>
       Curriculum Vitae
